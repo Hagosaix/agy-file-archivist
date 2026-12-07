@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AGY File Archivist local archive & OS artifacts
+_agy_archive/
+.DS_Store
+Thumbs.db

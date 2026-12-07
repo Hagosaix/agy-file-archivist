@@ -1,0 +1,16 @@
+{
+  "agy-file-archivist-lock-gate": {
+    "PreToolUse": [
+      {
+        "matcher": ".*lock_workspace$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -X utf8 scripts/lock_gate_hook.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

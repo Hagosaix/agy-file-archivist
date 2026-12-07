@@ -1,0 +1,21 @@
+{
+  "name": "agy-file-archivist",
+  "displayName": "AGY File Archivist",
+  "version": "0.2.0+1207",
+  "description": "零物理删除、强制防覆盖、单向归档的 Windows 安全目录结构整理与归档本地插件，内置零依赖 Stdio MCP Server、锁根强制审批 Hook 与隔离型 Custom Agent (@archive / @filearchive / @fa)。",
+  "logo": "assets/logo.png",
+  "author": "Eiscy",
+  "repository": "https://github.com/Hagosaix/agy-file-archivist",
+  "keywords": [
+    "archive",
+    "filearchive",
+    "fa",
+    "file-archivist",
+    "organizer"
+  ],
+  "suggestedPrompts": [
+    "读取项目 README 并扫描当前目录结构，输出宏观整理方案与 >100MB 大文件清单",
+    "按模块梳理散乱文档并规范重命名，将废弃草稿安全归入 _agy_archive 归档池",
+    "查看当前安全整理锁根状态、受保护禁区及本批次审计报告"
+  ]
+}

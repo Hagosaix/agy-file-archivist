@@ -1,0 +1,50 @@
+{
+  "mcpServers": {
+    "archivist": {
+      "command": "python",
+      "args": [
+        "-X",
+        "utf8",
+        "${PLUGIN_ROOT}/server/archivist_mcp.py"
+      ],
+      "tools": {
+        "get_session_status": {
+          "eager": true
+        },
+        "lock_workspace": {
+          "eager": true
+        },
+        "add_protected_paths": {
+          "eager": true
+        },
+        "scan_workspace_overview": {
+          "eager": true
+        },
+        "list_directory": {
+          "eager": true
+        },
+        "stat_path": {
+          "eager": true
+        },
+        "search_files": {
+          "eager": true
+        },
+        "create_directory": {
+          "eager": true
+        },
+        "copy_item": {
+          "eager": true
+        },
+        "move_or_rename": {
+          "eager": true
+        },
+        "archive_item": {
+          "eager": true
+        },
+        "get_audit_report": {
+          "eager": true
+        }
+      }
+    }
+  }
+}
